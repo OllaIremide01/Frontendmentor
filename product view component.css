@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: hsl(30, 38%, 92%);
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    min-height: 100vh;
+}
+.container{
+    width: 35%;
+    height: 455px;
+    background-color:hsl(0, 0%, 100%) ;
+    border-radius: 10px;
+    display: flex;
+    /* justify-content: center; *
+    /* align-items: center; */
+}
+
+img{
+    width: 50%;
+    border-radius: 10px 0  0 10px;
+
+}
+.content{
+    padding-left:  30px;
+    align-items: center;
+}
+p{
+    color:hsl(228, 12%, 48%) ;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 14px;
+}
+
+.perf{
+    padding: 30px 0 0 0;
+}
+h1{
+     font-family: "Fraunces", serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-variation-settings:
+    "SOFT" 0,
+    "WONK" 0;
+}
+
+.cont{
+    padding: 30px 0;
+    color:hsl(158, 42%, 18%);
+}
+.cost{
+     display: flex;
+     padding: 20px 0;
+    
+}
+.costt{
+   color: hsl(158, 36%, 37%);
+}
+ button{
+  background-color:hsl(158, 36%, 37%); 
+  padding: 15px 80px 15px 80px;
+  border-radius: 10px;
+  border: none;
+  color: hsl(0, 0%, 100%);
+ }
+ del{
+    position: absolute;
+    bottom: 342.5px;
+    padding: 0 15px;
+ }
+ .bi{
+    padding: 0 10px;
+ }
